@@ -10,6 +10,7 @@ import { TrustStrip } from './components/TrustStrip'
 import { Services } from './components/Services'
 import { Fleet } from './components/Fleet'
 import { Locations } from './components/Locations'
+import { KeywordDirectory } from './components/KeywordDirectory'
 import { Routes } from './components/Routes'
 import { HowItWorks } from './components/HowItWorks'
 import { FAQ } from './components/FAQ'
@@ -62,6 +63,7 @@ export default function Home(props: Props) {
         <Services onOpenService={onOpenService} />
         <Fleet key={fleetOpensOn} opensOn={fleetOpensOn} onQuote={onQuote} />
         <Locations onQuote={onQuote} />
+        <KeywordDirectory onQuote={onQuote} />
         <Routes onQuote={onQuote} />
         <HowItWorks />
         <FAQ onQuote={onQuote} />
