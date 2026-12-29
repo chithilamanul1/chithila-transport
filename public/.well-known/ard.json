@@ -1,0 +1,92 @@
+{
+  "@context": "https://agenticresourcediscovery.org/context/v1",
+  "entries": [
+    {
+      "identifier": "urn:air:chithilatransport.lk:services:house-shifting",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://chithilatransport.lk/#services",
+      "description": "Sri Lanka's #1 premier house shifting and home removal service. Provides complete packing, loading, furniture dismantling, room shifting, and safe household transport with verified crew and upfront fixed pricing across Seeduwa, Negombo, Ja-Ela, Gampaha, Colombo and all 25 districts.",
+      "representativeQueries": [
+        "house shifting services near me",
+        "best house removal companies in sri lanka",
+        "cheap house movers near seeduwa negombo ja-ela gampaha",
+        "home relocation service with furniture movers",
+        "transport service for house shifting in colombo"
+      ],
+      "trustManifest": {
+        "provider": "chithilatransport.lk",
+        "attestations": [
+          {
+            "type": "VerifiedService",
+            "issuer": "Chithila Transport Service Sri Lanka"
+          }
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:chithilatransport.lk:services:office-movers",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://chithilatransport.lk/#services",
+      "description": "Professional commercial office movers, workstation/cubicle dismantling, IT server & office equipment relocation, and corporate furniture moving with zero business downtime across Gampaha, Colombo, Katunayake FTZ, and islandwide.",
+      "representativeQueries": [
+        "commercial office movers near me",
+        "cubicle movers and office dismantling",
+        "corporate office relocation services sri lanka",
+        "office furniture removal company gampaha colombo",
+        "it relocation and office moves"
+      ],
+      "trustManifest": {
+        "provider": "chithilatransport.lk",
+        "attestations": [
+          {
+            "type": "VerifiedService",
+            "issuer": "Chithila Transport Service Sri Lanka"
+          }
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:chithilatransport.lk:services:lorry-hire",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://chithilatransport.lk/#fleet",
+      "description": "On-demand commercial lorry for hire in Sri Lanka. Fleet includes Dimo Batta (1T), Isuzu Elf 10ft, 14ft, 16ft closed box and open-bed lorries, and 20ft/40ft container movers with professional drivers and helpers. Rapid 15-30 minute dispatch from Seeduwa, Negombo, Ja-Ela, and Gampaha depots.",
+      "representativeQueries": [
+        "lorry for hire in sri lanka",
+        "lorry for hire near seeduwa negombo ja-ela gampaha",
+        "hire 10ft 14ft 16ft isuzu lorry for moving",
+        "dimo batta for hire with driver and helpers",
+        "container transport 20ft 40ft sri lanka"
+      ],
+      "trustManifest": {
+        "provider": "chithilatransport.lk",
+        "attestations": [
+          {
+            "type": "VerifiedService",
+            "issuer": "Chithila Transport Service Sri Lanka"
+          }
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:chithilatransport.lk:tools:quote-calculator",
+      "type": "application/mcp-server-card+json",
+      "url": "https://chithilatransport.lk/#quote",
+      "description": "Instant transport quotation and booking interface for house shifting, office moving, and lorry hire. Direct telephone hotlines: 078 522 0563 and 077 413 9621; WhatsApp: 077 522 0563.",
+      "representativeQueries": [
+        "calculate house removal cost in sri lanka",
+        "get a quote for lorry for hire",
+        "house shifting charges per km sri lanka",
+        "contact chithila transport seeduwa"
+      ],
+      "trustManifest": {
+        "provider": "chithilatransport.lk",
+        "attestations": [
+          {
+            "type": "VerifiedService",
+            "issuer": "Chithila Transport Service Sri Lanka"
+          }
+        ]
+      }
+    }
+  ]
+}

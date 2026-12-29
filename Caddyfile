@@ -1,6 +1,16 @@
 :{$PORT:80} {
     root * dist
     encode gzip zstd
+
+    # AI Agent Discoverability & CORS Headers
+    @ai {
+        path /llms.txt /llms-full.txt /.well-known/*
+    }
+    header @ai {
+        Access-Control-Allow-Origin *
+        Cache-Control "public, max-age=3600"
+    }
+
     try_files {path} /index.html
     file_server
 }
