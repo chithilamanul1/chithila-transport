@@ -1,0 +1,6 @@
+# Robots.txt for https://chithilatransport.lk
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://chithilatransport.lk/sitemap.xml

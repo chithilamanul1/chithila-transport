@@ -1,0 +1,60 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORT — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORT MUST NEVER BE DELETED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss';
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+@theme {
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Figtree', sans-serif;
+
+  /* Navy is sampled from the Chithila Transport logo. */
+  --color-navy: #012b5b;
+  --color-navy-soft: #1c4475;
+  --color-blue: #1a5cf0;
+  --color-blue-deep: #1249c7;
+  --color-ink: #0a1a30;
+  --color-muted: #4b5b70;
+  --color-line: #d9e0e9;
+  --color-mist: #f1f4f8;
+  --color-pale: #bfd0e6;
+  --color-danger: #b4231a;
+
+  --ease-strong: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: white;
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Clears the header, which stays on screen below the desktop width. */
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+  @media (width >= 64rem) {
+    section[id] {
+      scroll-margin-top: 0;
+    }
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+  }
+}
